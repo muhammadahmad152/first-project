@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product details — NovaCart</title>
+  <meta name="description" content="View product details, price, availability and customer rating. Add to cart or save to your wishlist.">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="product-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="navbar"></div>
+
+  <main id="main">
+    <section class="section-sm">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="/index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="/products.html">Shop</a>
+          <span class="sep">/</span>
+          <a href="/products.html" id="detail-breadcrumb-category">Category</a>
+        </div>
+
+        <div id="product-detail">
+          <div class="loading-row"><span class="spinner dark"></span> Loading product…</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="related-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">You may also like</span>
+            <h2>Related products</h2>
+          </div>
+          <a class="btn btn-outline btn-sm" href="/products.html">Browse all</a>
+        </div>
+        <div class="product-grid" id="related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

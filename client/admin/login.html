@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin login — NovaCart</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body" data-admin-page="login">
+  <main class="admin-login-page">
+    <div class="admin-login-card">
+      <a class="brand" href="/index.html">
+        <span class="brand-mark">N</span>
+        <span>NovaCart</span>
+      </a>
+      <h1>Admin sign in</h1>
+      <p class="auth-sub">Restricted area for store administrators.</p>
+
+      <form id="admin-login-form" novalidate>
+        <div class="field">
+          <label for="admin-email">Email</label>
+          <input class="input" id="admin-email" name="email" type="email" autocomplete="email"
+            required placeholder="admin@novacart.com">
+        </div>
+        <div class="field">
+          <label for="admin-password">Password</label>
+          <input class="input" id="admin-password" name="password" type="password"
+            autocomplete="current-password" required placeholder="Admin password">
+        </div>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Sign in to admin</button>
+      </form>
+
+      <div class="demo-box">
+        <strong>Default admin</strong><br>
+        <code>admin@novacart.com</code> / <code>Admin@12345</code>
+      </div>
+
+      <a class="admin-back-link" href="/index.html">← Back to storefront</a>
+    </div>
+  </main>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

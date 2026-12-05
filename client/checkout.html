@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — NovaCart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="checkout" data-require-auth="true">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="navbar"></div>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="/index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="/cart.html">Cart</a>
+          <span class="sep">/</span>
+          <span>Checkout</span>
+        </div>
+        <h1>Checkout</h1>
+        <p>Enter your delivery details and confirm your order. Pay cash on delivery.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container" id="checkout-root">
+        <div class="loading-row"><span class="spinner dark"></span> Preparing checkout…</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/orders.js"></script>
+</body>
+</html>

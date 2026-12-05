@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — NovaCart Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body" data-admin-page="products">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+
+    <div class="admin-content">
+      <header class="admin-topbar">
+        <div style="display:flex;align-items:center;gap:12px">
+          <button class="admin-menu-btn" id="admin-menu-btn" type="button" aria-label="Toggle menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div>
+            <h1>Products</h1>
+            <p>Create, edit and remove catalogue items</p>
+          </div>
+        </div>
+        <div class="admin-user" data-admin-user></div>
+      </header>
+
+      <main class="admin-main">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Product catalogue</h2>
+              <p>Images upload to the server /uploads folder</p>
+            </div>
+            <div class="admin-toolbar">
+              <input class="input" id="admin-product-search" type="search"
+                placeholder="Search products…" aria-label="Search products">
+              <button class="btn btn-primary" id="add-product-btn" type="button">+ Add product</button>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Price</th>
+                  <th>Stock</th>
+                  <th>Featured</th>
+                  <th>Rating</th>
+                  <th style="text-align:right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="products-tbody">
+                <tr><td colspan="6"><div class="loading-row"><span class="spinner dark"></span> Loading products…</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop all products — NovaCart</title>
+  <meta name="description" content="Browse the full NovaCart catalogue. Search, filter by category, sort by price and find your next favourite.">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="products">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="navbar"></div>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="/index.html">Home</a>
+          <span class="sep">/</span>
+          <span>Shop</span>
+        </div>
+        <h1>All products</h1>
+        <p>Every item in the NovaCart collection, in one place. Filter, sort and find exactly what you need.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="catalog-layout">
+          <aside class="filters" aria-label="Product filters">
+            <h2>Filters</h2>
+
+            <div class="filter-group">
+              <label for="search-input">Search</label>
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input class="input" id="search-input" type="search" placeholder="Search products…" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <label for="category-filter">Category</label>
+              <select class="select" id="category-filter">
+                <option value="">All categories</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="sort-filter">Sort by</label>
+              <select class="select" id="sort-filter">
+                <option value="newest">Newest first</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="rating">Highest rated</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </div>
+
+            <div class="summary-note" style="margin-bottom:0">
+              Free shipping on orders over $75. Cash on Delivery available.
+            </div>
+          </aside>
+
+          <div>
+            <div class="catalog-toolbar">
+              <p class="result-count" id="result-count">Loading products…</p>
+              <div class="toolbar-controls">
+                <a class="btn btn-outline btn-sm" href="/wishlist.html">My wishlist</a>
+              </div>
+            </div>
+
+            <div class="product-grid" id="product-grid"></div>
+            <div class="pagination" id="pagination" aria-label="Product pages"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

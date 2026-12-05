@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My orders — NovaCart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="orders" data-require-auth="true">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="navbar"></div>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="/index.html">Home</a>
+          <span class="sep">/</span>
+          <span>My orders</span>
+        </div>
+        <h1>My orders</h1>
+        <p>Track your orders and see what is on its way.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div id="order-success"></div>
+        <div id="orders-root">
+          <div class="loading-row"><span class="spinner dark"></span> Loading your orders…</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/orders.js"></script>
+</body>
+</html>

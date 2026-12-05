@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-label="NovaCart shopping illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#1e1b4b" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect x="40" y="40" width="820" height="820" rx="96" fill="url(#bg)"/>
+  <circle cx="735" cy="170" r="150" fill="#ffffff" opacity="0.10"/>
+  <circle cx="160" cy="720" r="190" fill="#ffffff" opacity="0.08"/>
+  <circle cx="770" cy="700" r="70" fill="#ffffff" opacity="0.12"/>
+
+  <!-- floating product card (left) -->
+  <g filter="url(#shadow)" transform="rotate(-9 240 330)">
+    <rect x="120" y="210" width="230" height="280" rx="28" fill="url(#card1)"/>
+    <rect x="146" y="240" width="178" height="128" rx="18" fill="#c7d2fe"/>
+    <circle cx="196" cy="292" r="18" fill="#818cf8"/>
+    <path d="M170 368 L232 306 L284 368 Z" fill="#a5b4fc"/>
+    <rect x="146" y="386" width="120" height="14" rx="7" fill="#475569" opacity="0.8"/>
+    <rect x="146" y="410" width="86" height="12" rx="6" fill="#64748b" opacity="0.45"/>
+    <rect x="146" y="440" width="64" height="24" rx="12" fill="#4f46e5"/>
+  </g>
+
+  <!-- floating product card (right) -->
+  <g filter="url(#shadow)" transform="rotate(8 690 350)">
+    <rect x="560" y="220" width="210" height="250" rx="26" fill="url(#card2)"/>
+    <circle cx="665" cy="305" r="56" fill="#f59e0b" opacity="0.35"/>
+    <circle cx="665" cy="305" r="34" fill="#b45309" opacity="0.55"/>
+    <rect x="588" y="386" width="110" height="14" rx="7" fill="#78350f" opacity="0.7"/>
+    <rect x="588" y="410" width="78" height="12" rx="6" fill="#92400e" opacity="0.4"/>
+    <rect x="588" y="438" width="60" height="22" rx="11" fill="#b45309"/>
+  </g>
+
+  <!-- shopping bag -->
+  <g filter="url(#shadow)">
+    <path d="M300 360 h300 a24 24 0 0 1 24 26 l-16 250 a24 24 0 0 1-24 22 H316 a24 24 0 0 1-24-22 l-16-250 a24 24 0 0 1 24-26 z" fill="url(#bag)"/>
+    <path d="M372 372 v-38 a78 78 0 0 1 156 0 v38" fill="none" stroke="#4f46e5" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="450" cy="505" r="46" fill="#4f46e5"/>
+    <path d="M430 505 l14 15 27-30" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="392" y="580" width="116" height="14" rx="7" fill="#93a5c4" opacity="0.7"/>
+    <rect x="414" y="606" width="72" height="11" rx="5.5" fill="#a8b6cd" opacity="0.6"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#ffffff" opacity="0.9">
+    <path d="M740 520 l8 20 20 8 -20 8 -8 20 -8-20 -20-8 20-8z"/>
+    <path d="M170 520 l6 15 15 6 -15 6 -6 15 -6-15 -15-6 15-6z" opacity="0.7"/>
+    <circle cx="782" cy="420" r="8"/>
+  </g>
+</svg>

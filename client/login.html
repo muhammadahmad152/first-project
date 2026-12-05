@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in — NovaCart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="navbar"></div>
+
+  <main id="main">
+    <div class="auth-page">
+      <div class="auth-card">
+        <a class="brand" href="/index.html">
+          <span class="brand-mark">N</span>
+          <span>NovaCart</span>
+        </a>
+
+        <h1>Welcome back</h1>
+        <p class="auth-sub">Log in to sync your cart, wishlist and orders.</p>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="login-email">Email</label>
+            <input class="input" id="login-email" name="email" type="email"
+              autocomplete="email" required placeholder="you@example.com">
+          </div>
+
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input class="input" id="login-password" name="password" type="password"
+              autocomplete="current-password" required placeholder="Your password">
+          </div>
+
+          <button class="btn btn-primary btn-block btn-lg" type="submit">Log in</button>
+        </form>
+
+        <p class="auth-foot">
+          New to NovaCart? <a href="/register.html">Create an account</a>
+        </p>
+
+        <div class="demo-box">
+          <strong>Demo customer</strong><br>
+          <code>demo@novacart.com</code> / <code>Demo@12345</code>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
